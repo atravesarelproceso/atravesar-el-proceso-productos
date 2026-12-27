@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Atravesar el proceso//Reto 21 dias//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:reto21-dia1@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270104T040000
+DTEND:20270104T041500
+SUMMARY:Reto 21 días · Día 1: Empezar sin estar listo
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 1 del reto: Empezar sin estar listo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia2@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270105T040000
+DTEND:20270105T041500
+SUMMARY:Reto 21 días · Día 2: Los años perdidos
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 2 del reto: Los años perdidos
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia3@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270106T040000
+DTEND:20270106T041500
+SUMMARY:Reto 21 días · Día 3: La culpa
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 3 del reto: La culpa
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia4@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270107T040000
+DTEND:20270107T041500
+SUMMARY:Reto 21 días · Día 4: El corazón roto
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 4 del reto: El corazón roto
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia5@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270108T040000
+DTEND:20270108T041500
+SUMMARY:Reto 21 días · Día 5: Perdonar
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 5 del reto: Perdonar
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia6@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270109T040000
+DTEND:20270109T041500
+SUMMARY:Reto 21 días · Día 6: Lo que no controlo
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 6 del reto: Lo que no controlo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia7@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270110T040000
+DTEND:20270110T041500
+SUMMARY:Reto 21 días · Día 7: Descansar
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 7 del reto: Descansar
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia8@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270111T040000
+DTEND:20270111T041500
+SUMMARY:Reto 21 días · Día 8: El miedo
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 8 del reto: El miedo
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia9@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270112T040000
+DTEND:20270112T041500
+SUMMARY:Reto 21 días · Día 9: La ansiedad de la madrugada
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 9 del reto: La ansiedad de la madrugada
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia10@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270113T040000
+DTEND:20270113T041500
+SUMMARY:Reto 21 días · Día 10: La salud
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 10 del reto: La salud
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia11@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270114T040000
+DTEND:20270114T041500
+SUMMARY:Reto 21 días · Día 11: Sin fuerzas
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 11 del reto: Sin fuerzas
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia12@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270115T040000
+DTEND:20270115T041500
+SUMMARY:Reto 21 días · Día 12: La soledad
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 12 del reto: La soledad
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia13@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270116T040000
+DTEND:20270116T041500
+SUMMARY:Reto 21 días · Día 13: La familia
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 13 del reto: La familia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia14@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270117T040000
+DTEND:20270117T041500
+SUMMARY:Reto 21 días · Día 14: La provisión
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 14 del reto: La provisión
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia15@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270118T040000
+DTEND:20270118T041500
+SUMMARY:Reto 21 días · Día 15: La espera
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 15 del reto: La espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia16@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270119T040000
+DTEND:20270119T041500
+SUMMARY:Reto 21 días · Día 16: El desierto que prepara
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 16 del reto: El desierto que prepara
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia17@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270120T040000
+DTEND:20270120T041500
+SUMMARY:Reto 21 días · Día 17: La vasija rehecha
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 17 del reto: La vasija rehecha
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia18@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270121T040000
+DTEND:20270121T041500
+SUMMARY:Reto 21 días · Día 18: Mis pasos
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 18 del reto: Mis pasos
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia19@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270122T040000
+DTEND:20270122T041500
+SUMMARY:Reto 21 días · Día 19: Lo que Dios empezó en mí
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 19 del reto: Lo que Dios empezó en mí
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia20@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270123T040000
+DTEND:20270123T041500
+SUMMARY:Reto 21 días · Día 20: Prepárate
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 20 del reto: Prepárate
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reto21-dia21@atravesarelproceso
+DTSTAMP:20261227T000000Z
+DTSTART:20270124T040000
+DTEND:20270124T041500
+SUMMARY:Reto 21 días · Día 21: Cruzar el río
+DESCRIPTION:Oración del día en @atravesarelproceso. Ora con tu compañero.\nhttps://atravesarelproceso.github.io/atravesar-el-proceso-productos/reto-21-dias.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Día 21 del reto: Cruzar el río
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

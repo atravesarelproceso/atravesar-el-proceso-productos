@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reto de 21 días de oración y ayuno · Atravesar el proceso</title>
+<meta name="description" content="Del 4 al 24 de enero: 21 días de oración y ayuno, con alguien. Cada madrugada a las 4:00. Gratis.">
+<meta property="og:title" content="Reto de 21 días de oración y ayuno · Atravesar el proceso">
+<meta property="og:description" content="Del 4 al 24 de enero: 21 días de oración y ayuno, con alguien. Cada madrugada a las 4:00. Gratis.">
+<meta property="og:image" content="img/compartir.jpg">
+<link rel="icon" href="img/icono.png">
+<style>
+@font-face{font-family:Lora;src:url(fuentes/Lora-Regular.ttf)}
+@font-face{font-family:Lora;font-style:italic;src:url(fuentes/Lora-Italic.ttf)}
+@font-face{font-family:Lora;font-weight:600;src:url(fuentes/Lora-SemiBold.ttf)}
+@font-face{font-family:Lato;src:url(fuentes/Lato-Regular.ttf)}
+@font-face{font-family:Lato;font-weight:700;src:url(fuentes/Lato-Bold.ttf)}
+:root{--noche:#0E1F27;--oro:#E0A63C;--alba:#F3C978;--ambar:#C9842E;--bruma:#9DB2B4;--salvia:#6E8C88;--papel:#FBFAF7;--tinta:#1F2E35}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lora,Georgia,serif;color:var(--tinta);background:var(--papel);line-height:1.6}
+a{color:inherit}
+.et{font-family:Lato,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ambar)}
+.raya{width:44px;height:2px;background:var(--oro);margin:1.2rem auto}
+.sec{max-width:640px;margin:0 auto;padding:3.5rem 1.4rem}
+.c{text-align:center}
+header{background:radial-gradient(ellipse at 50% 110%,#3b3a2c 0%,#16303A 45%,var(--noche) 75%);color:var(--papel);text-align:center;padding:3.2rem 1.4rem 3.6rem}
+header img{width:110px}
+header h1{font-weight:400;font-size:2.3rem;letter-spacing:.06em;line-height:1.15;margin-top:.6rem}
+header .vers{font-style:italic;color:var(--alba);font-size:1.12rem;max-width:30rem;margin:0 auto}
+header .cita{font-family:Lato,sans-serif;font-size:.72rem;letter-spacing:.25em;color:var(--bruma);margin-top:.5rem}
+header .madre{color:#D9E2E2;margin-top:1.4rem;font-size:1rem}
+.btn{display:inline-block;background:var(--oro);color:var(--noche);font-family:Lato,sans-serif;font-weight:700;text-decoration:none;padding:1rem 1.6rem;border-radius:999px;font-size:1rem;box-shadow:0 6px 20px rgba(224,166,60,.35)}
+.btn:hover{background:var(--alba)}
+.regalo{display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap;justify-content:center}
+.regalo img{width:200px;border-radius:6px;box-shadow:0 14px 34px rgba(14,31,39,.35)}
+.regalo>div{flex:1;min-width:240px}
+h2{font-weight:400;font-size:1.7rem;line-height:1.25;margin:.4rem 0 .8rem}
+ul.lista{list-style:none;margin:1rem 0 1.4rem}
+ul.lista li{padding:.35rem 0 .35rem 1.6rem;position:relative}
+ul.lista li:before{content:"";position:absolute;left:0;top:.85rem;width:9px;height:9px;border-radius:50%;background:var(--oro)}
+.franjas{background:#F3EEE5}
+.f{display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(110,140,136,.25)}
+.f b{font-family:Lato,sans-serif;color:var(--ambar);width:3.6rem;flex:none}
+.redes{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.redes a{font-family:Lato,sans-serif;font-weight:700;text-decoration:none;border:1.5px solid var(--salvia);color:var(--tinta);padding:.7rem 1.2rem;border-radius:999px}
+.redes a:hover{border-color:var(--oro);background:#fff}
+.libros{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:1rem;margin-top:1.6rem}
+.libros figure{text-align:center;font-size:.85rem}
+.libros img{width:100%;border-radius:4px;box-shadow:0 8px 20px rgba(14,31,39,.25)}
+.libros figcaption{margin-top:.5rem;line-height:1.3}
+.pronto{font-family:Lato,sans-serif;font-size:.8rem;color:var(--salvia);margin-top:1.2rem}
+.destacado{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;justify-content:center;text-align:left;background:#F3EEE5;border-radius:12px;padding:1.4rem;margin-top:1.6rem}
+.destacado img{width:220px;max-width:100%;border-radius:6px;box-shadow:0 14px 34px rgba(14,31,39,.3)}
+.destacado>div{flex:1;min-width:220px}
+.precio{font-family:Lato,sans-serif;font-weight:700;font-size:1.6rem;color:var(--ambar);margin:.4rem 0 .8rem}
+.libros figure{display:flex;flex-direction:column;align-items:center}
+.btn.chico{padding:.55rem 1rem;font-size:.85rem;margin-top:.6rem;box-shadow:none}
+footer{background:var(--noche);color:var(--bruma);font-family:Lato,sans-serif;font-size:.82rem;text-align:center;padding:2.4rem 1.4rem}
+footer p{max-width:36rem;margin:.5rem auto}
+footer .fuerte{color:var(--alba);font-family:Lora,serif;font-style:italic;font-size:1.05rem}
+
+.or{background:#fff;border-radius:12px;padding:1.3rem 1.3rem 1.1rem;margin:1rem 0;box-shadow:0 4px 18px rgba(14,31,39,.07)}
+.or h3{font-weight:600;font-size:1.15rem}
+.or .v{font-style:italic;color:#5a6a6e;margin:.5rem 0}
+.or .o{margin:.6rem 0;white-space:pre-line}
+.or .g{font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia)}
+.or .g a{color:var(--ambar);font-weight:700}
+.todas{background:var(--noche);color:var(--papel);border-radius:14px;padding:1.6rem 1.4rem;white-space:pre-line;font-size:1.05rem}
+.indice{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1rem}
+.indice a{font-family:Lato,sans-serif;font-size:.85rem;text-decoration:none;border:1.5px solid var(--salvia);padding:.4rem .8rem;border-radius:999px}
+.dia{display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid rgba(110,140,136,.25)}
+.dia b{font-family:Lato,sans-serif;color:var(--ambar);width:3.2rem;flex:none}
+.hoja{border:2px dashed var(--salvia);border-radius:12px;padding:1.2rem;margin-top:1rem}
+.hoja p{margin:.6rem 0;border-bottom:1px solid #ccd;padding-bottom:1.2rem}
+@media print{header,.btn,.indice,footer{display:none}}
+</style>
+</head>
+<body>
+<header><img src="img/icono.png" alt=""><h1>21 días de oración y ayuno</h1><p class="vers">«Desde el primer día que dispusiste tu corazón a entender y a humillarte en la presencia de tu Dios, fueron oídas tus palabras»</p><p class="cita">DANIEL 10:12</p><p class="madre">Del lunes 4 al domingo 24 de enero de 2027 · Cada madrugada a las 4:00</p></header>
+<section class="sec"><p class="et c">El camino de preparación</p><h2 class="c">No es el final</h2><p>Si este tiempo te sentiste derrotado o desechado, no es el final: es el camino de preparación. Israel no entró a la tierra prometida el día que salió de Egipto: Dios lo fue preparando en el camino. Dios no espera a que estés listo: Él te prepara. Y puedes confiar en lo que está formando en ti.</p></section>
+<section class="sec franjas"><p class="et c">Cómo se hace</p><ul class="lista"><li><strong>Cada día a las 4:00</strong> sale la oración del día en Instagram, Facebook y TikTok (@atravesarelproceso). Si no puedes a esa hora, hazla cuando puedas.</li><li><strong>Hazlo con alguien.</strong> Tu pareja, tu mamá, una amiga, tu grupo. Pueden orar por lo mismo o cada uno por lo suyo, pero se escriben cada día.</li><li><strong>Elige tu ayuno:</strong> una comida al día · el azúcar · las redes hasta el mediodía · las series · las quejas.</li><li><strong>Comenta cada día</strong> el nombre de alguien por quien oras. Oramos por todos.</li></ul><p style="font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia)">No ayunes comida si estás embarazada o dando pecho, si tienes diabetes, tomas medicamentos o tuviste problemas con la comida: ayuna de otra cosa y consulta a tu médico. El ayuno no es para convencer a Dios: es para hacerle espacio.</p><p class="c" style="margin-top:1.4rem"><a class="btn" href="reto-21-dias.ics">Poner el recordatorio en mi celular</a></p><p class="c" style="font-family:Lato,sans-serif;font-size:.8rem;color:var(--salvia);margin-top:.6rem">Te avisa cada día a las 4:00, del 4 al 24 de enero. Puedes cambiar la hora en tu calendario.</p></section>
+<section class="sec"><p class="et c">Los 21 días</p><h3 style="margin-top:1.6rem">Semana 1 · Soltar lo que pasó</h3><div class="dia"><b>Día 1</b><div><strong>Empezar sin estar listo</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas» (Josué 1:9)</span></div></div><div class="dia"><b>Día 2</b><div><strong>Los años perdidos</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Y os restituiré los años que comió la oruga» (Joel 2:25)</span></div></div><div class="dia"><b>Día 3</b><div><strong>La culpa</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Cuanto está lejos el oriente del occidente, hizo alejar de nosotros nuestras rebeliones» (Salmo 103:12)</span></div></div><div class="dia"><b>Día 4</b><div><strong>El corazón roto</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Cercano está Jehová a los quebrantados de corazón» (Salmo 34:18)</span></div></div><div class="dia"><b>Día 5</b><div><strong>Perdonar</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Antes sed benignos unos con otros, misericordiosos, perdonándoos unos a otros, como Dios también os perdonó a vosotros en Cristo» (Efesios 4:32)</span></div></div><div class="dia"><b>Día 6</b><div><strong>Lo que no controlo</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Echando toda vuestra ansiedad sobre él, porque él tiene cuidado de vosotros» (1 Pedro 5:7)</span></div></div><div class="dia"><b>Día 7</b><div><strong>Descansar</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar» (Mateo 11:28)</span></div></div><p class="g" style="font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia);margin-top:.6rem">Para seguir después de esta semana: <a href="regalo/atravesar-el-proceso-regalo.pdf" style="color:var(--ambar);font-weight:700">Mi punto de partida (gratis)</a></p><h3 style="margin-top:1.6rem">Semana 2 · Sanar en el camino</h3><div class="dia"><b>Día 8</b><div><strong>El miedo</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«No temas, porque yo estoy contigo» (Isaías 41:10)</span></div></div><div class="dia"><b>Día 9</b><div><strong>La ansiedad de la madrugada</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Por nada estéis afanosos» (Filipenses 4:6)</span></div></div><div class="dia"><b>Día 10</b><div><strong>La salud</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Que tengas salud, así como prospera tu alma» (3 Juan 1:2)</span></div></div><div class="dia"><b>Día 11</b><div><strong>Sin fuerzas</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Él da esfuerzo al cansado, y multiplica las fuerzas al que no tiene ningunas» (Isaías 40:29)</span></div></div><div class="dia"><b>Día 12</b><div><strong>La soledad</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Él estará contigo, no te dejará, ni te desamparará» (Deuteronomio 31:8)</span></div></div><div class="dia"><b>Día 13</b><div><strong>La familia</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Pero yo y mi casa serviremos a Jehová» (Josué 24:15)</span></div></div><div class="dia"><b>Día 14</b><div><strong>La provisión</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Mi Dios, pues, suplirá todo lo que os falta» (Filipenses 4:19)</span></div></div><p class="g" style="font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia);margin-top:.6rem">Para seguir después de esta semana: <a href="miedo.html" style="color:var(--ambar);font-weight:700">Los rostros del miedo</a></p><h3 style="margin-top:1.6rem">Semana 3 · Prepararme para la tierra prometida</h3><div class="dia"><b>Día 15</b><div><strong>La espera</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Los que esperan a Jehová tendrán nuevas fuerzas» (Isaías 40:31)</span></div></div><div class="dia"><b>Día 16</b><div><strong>El desierto que prepara</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Y te acordarás de todo el camino por donde te ha traído Jehová tu Dios» (Deuteronomio 8:2)</span></div></div><div class="dia"><b>Día 17</b><div><strong>La vasija rehecha</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Y volvió y la hizo otra vasija, según le pareció mejor hacerla» (Jeremías 18:4)</span></div></div><div class="dia"><b>Día 18</b><div><strong>Mis pasos</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«El corazón del hombre piensa su camino; mas Jehová endereza sus pasos» (Proverbios 16:9)</span></div></div><div class="dia"><b>Día 19</b><div><strong>Lo que Dios empezó en mí</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«El que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo» (Filipenses 1:6)</span></div></div><div class="dia"><b>Día 20</b><div><strong>Prepárate</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Santificaos, porque Jehová hará mañana maravillas entre vosotros» (Josué 3:5)</span></div></div><div class="dia"><b>Día 21</b><div><strong>Cruzar el río</strong><br><span class="v" style="font-style:italic;color:#5a6a6e">«Cuando pases por las aguas, yo estaré contigo» (Isaías 43:2)</span></div></div><p class="g" style="font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia);margin-top:.6rem">Para seguir después de esta semana: <a href="diario.html" style="color:var(--ambar);font-weight:700">el Diario de 90 días</a></p></section>
+<section class="sec franjas"><p class="et c">Para imprimir o copiar</p><h2 class="c">Mi compañero de oración</h2><p class="c" style="font-style:italic">«Porque si cayeren, el uno levantará a su compañero» (Eclesiastés 4:10)</p><div class="hoja"><p>Yo: </p><p>Mi compañero o compañera: </p><p>¿Oramos por lo mismo o por algo distinto?: </p><p>Mi propósito para estos 21 días: </p><p>Su propósito: </p><p>Mi ayuno: </p><p>A qué hora nos escribimos cada día: </p></div></section>
+<section class="sec c"><p><a class="btn" href="oraciones.html">Ver todas las oraciones</a></p><p style="margin-top:1.2rem"><a href="regalo/atravesar-el-proceso-regalo.pdf">Descargar gratis «Mi punto de partida»</a></p></section>
+<footer>
+  <p class="fuerte">No lo atraviesas solo.</p>
+  <p>Si piensas en hacerte daño, busca ayuda hoy: habla con alguien de confianza o con la línea de crisis de tu país. Pedir ayuda también es una forma de confiar.</p>
+  <p>Este material acompaña y no sustituye la atención médica ni psicológica.</p>
+  <p>Textos bíblicos: Reina-Valera 1960™ © Sociedades Bíblicas en América Latina, 1960. Renovado © Sociedades Bíblicas Unidas, 1988.</p>
+  <p>#atravesarelproceso</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atravesar el proceso · Oraciones para tu proceso</title>
+<meta name="description" content="Oraciones gratis con promesas de la Biblia para cada dolor: años perdidos, madrugada, ansiedad, salud, cansancio, corazón roto, espera. Y el reto de 21 días de oración.">
+<meta property="og:title" content="Atravesar el proceso · Oraciones para tu proceso">
+<meta property="og:description" content="Oraciones gratis con promesas de la Biblia para cada dolor: años perdidos, madrugada, ansiedad, salud, cansancio, corazón roto, espera. Y el reto de 21 días de oración.">
+<meta property="og:image" content="img/compartir.jpg">
+<link rel="icon" href="img/icono.png">
+<style>
+@font-face{font-family:Lora;src:url(fuentes/Lora-Regular.ttf)}
+@font-face{font-family:Lora;font-style:italic;src:url(fuentes/Lora-Italic.ttf)}
+@font-face{font-family:Lora;font-weight:600;src:url(fuentes/Lora-SemiBold.ttf)}
+@font-face{font-family:Lato;src:url(fuentes/Lato-Regular.ttf)}
+@font-face{font-family:Lato;font-weight:700;src:url(fuentes/Lato-Bold.ttf)}
+:root{--noche:#0E1F27;--oro:#E0A63C;--alba:#F3C978;--ambar:#C9842E;--bruma:#9DB2B4;--salvia:#6E8C88;--papel:#FBFAF7;--tinta:#1F2E35}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Lora,Georgia,serif;color:var(--tinta);background:var(--papel);line-height:1.6}
+a{color:inherit}
+.et{font-family:Lato,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ambar)}
+.raya{width:44px;height:2px;background:var(--oro);margin:1.2rem auto}
+.sec{max-width:640px;margin:0 auto;padding:3.5rem 1.4rem}
+.c{text-align:center}
+header{background:radial-gradient(ellipse at 50% 110%,#3b3a2c 0%,#16303A 45%,var(--noche) 75%);color:var(--papel);text-align:center;padding:3.2rem 1.4rem 3.6rem}
+header img{width:110px}
+header h1{font-weight:400;font-size:2.3rem;letter-spacing:.06em;line-height:1.15;margin-top:.6rem}
+header .vers{font-style:italic;color:var(--alba);font-size:1.12rem;max-width:30rem;margin:0 auto}
+header .cita{font-family:Lato,sans-serif;font-size:.72rem;letter-spacing:.25em;color:var(--bruma);margin-top:.5rem}
+header .madre{color:#D9E2E2;margin-top:1.4rem;font-size:1rem}
+.btn{display:inline-block;background:var(--oro);color:var(--noche);font-family:Lato,sans-serif;font-weight:700;text-decoration:none;padding:1rem 1.6rem;border-radius:999px;font-size:1rem;box-shadow:0 6px 20px rgba(224,166,60,.35)}
+.btn:hover{background:var(--alba)}
+.regalo{display:flex;gap:1.6rem;align-items:center;flex-wrap:wrap;justify-content:center}
+.regalo img{width:200px;border-radius:6px;box-shadow:0 14px 34px rgba(14,31,39,.35)}
+.regalo>div{flex:1;min-width:240px}
+h2{font-weight:400;font-size:1.7rem;line-height:1.25;margin:.4rem 0 .8rem}
+ul.lista{list-style:none;margin:1rem 0 1.4rem}
+ul.lista li{padding:.35rem 0 .35rem 1.6rem;position:relative}
+ul.lista li:before{content:"";position:absolute;left:0;top:.85rem;width:9px;height:9px;border-radius:50%;background:var(--oro)}
+.franjas{background:#F3EEE5}
+.f{display:flex;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(110,140,136,.25)}
+.f b{font-family:Lato,sans-serif;color:var(--ambar);width:3.6rem;flex:none}
+.redes{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.redes a{font-family:Lato,sans-serif;font-weight:700;text-decoration:none;border:1.5px solid var(--salvia);color:var(--tinta);padding:.7rem 1.2rem;border-radius:999px}
+.redes a:hover{border-color:var(--oro);background:#fff}
+.libros{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:1rem;margin-top:1.6rem}
+.libros figure{text-align:center;font-size:.85rem}
+.libros img{width:100%;border-radius:4px;box-shadow:0 8px 20px rgba(14,31,39,.25)}
+.libros figcaption{margin-top:.5rem;line-height:1.3}
+.pronto{font-family:Lato,sans-serif;font-size:.8rem;color:var(--salvia);margin-top:1.2rem}
+.destacado{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap;justify-content:center;text-align:left;background:#F3EEE5;border-radius:12px;padding:1.4rem;margin-top:1.6rem}
+.destacado img{width:220px;max-width:100%;border-radius:6px;box-shadow:0 14px 34px rgba(14,31,39,.3)}
+.destacado>div{flex:1;min-width:220px}
+.precio{font-family:Lato,sans-serif;font-weight:700;font-size:1.6rem;color:var(--ambar);margin:.4rem 0 .8rem}
+.libros figure{display:flex;flex-direction:column;align-items:center}
+.btn.chico{padding:.55rem 1rem;font-size:.85rem;margin-top:.6rem;box-shadow:none}
+footer{background:var(--noche);color:var(--bruma);font-family:Lato,sans-serif;font-size:.82rem;text-align:center;padding:2.4rem 1.4rem}
+footer p{max-width:36rem;margin:.5rem auto}
+footer .fuerte{color:var(--alba);font-family:Lora,serif;font-style:italic;font-size:1.05rem}
+
+.or{background:#fff;border-radius:12px;padding:1.3rem 1.3rem 1.1rem;margin:1rem 0;box-shadow:0 4px 18px rgba(14,31,39,.07)}
+.or h3{font-weight:600;font-size:1.15rem}
+.or .v{font-style:italic;color:#5a6a6e;margin:.5rem 0}
+.or .o{margin:.6rem 0;white-space:pre-line}
+.or .g{font-family:Lato,sans-serif;font-size:.85rem;color:var(--salvia)}
+.or .g a{color:var(--ambar);font-weight:700}
+.todas{background:var(--noche);color:var(--papel);border-radius:14px;padding:1.6rem 1.4rem;white-space:pre-line;font-size:1.05rem}
+.indice{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1rem}
+.indice a{font-family:Lato,sans-serif;font-size:.85rem;text-decoration:none;border:1.5px solid var(--salvia);padding:.4rem .8rem;border-radius:999px}
+.dia{display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid rgba(110,140,136,.25)}
+.dia b{font-family:Lato,sans-serif;color:var(--ambar);width:3.2rem;flex:none}
+.hoja{border:2px dashed var(--salvia);border-radius:12px;padding:1.2rem;margin-top:1rem}
+.hoja p{margin:.6rem 0;border-bottom:1px solid #ccd;padding-bottom:1.2rem}
+@media print{header,.btn,.indice,footer{display:none}}
+</style>
+</head>
+<body>
+<header><img src="img/icono.png" alt=""><h1>Oraciones para tu proceso</h1><p class="vers">«Cercano está Jehová a todos los que le invocan»</p><p class="cita">SALMO 145:18</p><p class="madre">Gratis, para ti y para quien lo necesite. No hace falta saber orar: lee despacio y repite.</p></header>
+<section class="sec c"><p class="et">Reto de enero</p><h2>21 días de oración y ayuno, con alguien</h2><p>Del 4 al 24 de enero. Cada madrugada a las 4:00, una oración. Hazlo con una persona: por lo mismo o cada uno por lo suyo.</p><p style="margin-top:1rem"><a class="btn" href="reto-21-dias.html">Quiero hacer el reto</a></p></section>
+<section class="sec"><p class="et c">Una oración por todos los procesos</p><div class="todas">Señor Jesús, hoy vengo con todo lo que traigo.
+Por los años que siento perdidos: tú sabes restituir.
+Por las noches en que mi mente no se apaga: sé mi paz.
+Por mi cuerpo cansado, y por el resultado que espero: quédate conmigo en la sala de espera.
+Por el pecho apretado: guarda mi corazón.
+Por el corazón roto y la silla vacía: acércate, tú estás cerca del quebrantado.
+Por lo que llevo años esperando: que no deje de esperar contigo.
+Por este año que pesó tanto: gracias, porque no me soltaste.
+No te pido que me quites el camino. Te pido que camines conmigo.
+Prepárame para lo que viene.
+En el nombre de Jesús, amén.</div></section>
+<section class="sec franjas"><p class="et c">Una oración para lo que estás viviendo</p><div class="indice"><a href="#anos">sientes que perdiste años</a><a href="#madrugada">son las 2 de la mañana y la mente no se apaga</a><a href="#ansiedad">el pecho se aprieta</a><a href="#miedo">un miedo te paraliza</a><a href="#salud">Salud</a><a href="#cansancio">ya no tienes fuerzas</a><a href="#corazon">el corazón está roto</a><a href="#espera">llevas mucho tiempo esperando</a><a href="#ano">el año pesó demasiado</a><a href="#dinero">no alcanza el dinero</a><a href="#soledad">te sientes solo</a></div><div class="or" id="anos"><h3>Cuando sientes que perdiste años</h3><p class="v">«Y os restituiré los años que comió la oruga, el saltón, el revoltón y la langosta» (Joel 2:25)</p><p class="o">Señor Jesús, tú ves el tiempo que se fue.
+No te pido que lo borre: te pido que estés conmigo en lo que viene.
+Enséñame a empezar otra vez, de tu mano. Amén.</p><p class="g">Si quieres ir más hondo: <a href="regalo/atravesar-el-proceso-regalo.pdf">Mi punto de partida (gratis)</a></p></div><div class="or" id="madrugada"><h3>Cuando son las 2 de la mañana y la mente no se apaga</h3><p class="v">«En paz me acostaré, y asimismo dormiré; porque solo tú, Jehová, me haces vivir confiado» (Salmo 4:8)</p><p class="o">Señor Jesús, a esta hora también estás despierto.
+Te entrego lo que no puedo resolver esta noche.
+Cuida tú la noche, para que yo pueda descansar. Amén.</p><p class="g">Si quieres ir más hondo: <a href="miedo.html">Los rostros del miedo</a></p></div><div class="or" id="ansiedad"><h3>Cuando el pecho se aprieta</h3><p class="v">«Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos en Cristo Jesús» (Filipenses 4:7)</p><p class="o">Señor Jesús, respiro y te nombro.
+No entiendo lo que siento, pero tú sí.
+Guarda mi corazón y mis pensamientos ahora mismo. Amén.</p><p class="g">Si quieres ir más hondo: <a href="miedo.html">Los rostros del miedo</a></p></div><div class="or" id="miedo"><h3>Cuando un miedo te paraliza</h3><p class="v">«No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia» (Isaías 41:10)</p><p class="o">Señor Jesús, tengo miedo, y te lo digo.
+Ponle nombre conmigo a lo que temo.
+Y dame el siguiente paso, aunque tiemble. Amén.</p><p class="g">Si quieres ir más hondo: <a href="miedo.html">Los rostros del miedo</a></p></div><div class="or" id="salud"><h3>Por tu salud o la de alguien que amas</h3><p class="v">«Amado, yo deseo que tú seas prosperado en todas las cosas, y que tengas salud, así como prospera tu alma» (3 Juan 1:2)</p><p class="o">Señor Jesús, pongo en tus manos este cuerpo y este resultado.
+Acompáñame en la sala de espera y en la cama.
+Da sabiduría a los médicos y paz a mi familia. Amén.</p><p class="g">Si quieres ir más hondo: <a href="manual.html">el Manual de acompañamiento</a></p></div><div class="or" id="cansancio"><h3>Cuando ya no tienes fuerzas</h3><p class="v">«Venid a mí todos los que estáis trabajados y cargados, y yo os haré descansar» (Mateo 11:28)</p><p class="o">Señor Jesús, llego así, vacío.
+No tengo una oración bonita, solo mi cansancio.
+Hazme descansar en ti esta noche. Amén.</p><p class="g">Si quieres ir más hondo: <a href="manual.html">el Manual de acompañamiento</a></p></div><div class="or" id="corazon"><h3>Cuando el corazón está roto</h3><p class="v">«Cercano está Jehová a los quebrantados de corazón; y salva a los contritos de espíritu» (Salmo 34:18)</p><p class="o">Señor Jesús, me duele, y no tengo que hacerme el fuerte contigo.
+Acércate a lo que se rompió.
+Quédate conmigo mientras sana. Amén.</p><p class="g">Si quieres ir más hondo: <a href="cuaderno.html">el Cuaderno de trabajo</a></p></div><div class="or" id="espera"><h3>Cuando llevas mucho tiempo esperando</h3><p class="v">«Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán» (Isaías 40:31)</p><p class="o">Señor Jesús, sigo esperando.
+Que no deje de esperar contigo.
+Renueva mis fuerzas para hoy. Amén.</p><p class="g">Si quieres ir más hondo: <a href="diario.html">el Diario de 90 días</a></p></div><div class="or" id="ano"><h3>Cuando el año pesó demasiado</h3><p class="v">«Por la misericordia de Jehová no hemos sido consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad» (Lamentaciones 3:22-23)</p><p class="o">Señor Jesús, gracias porque no me soltaste este año.
+Te entrego lo que perdí y lo que me dolió.
+Empiezo mañana de nuevo, contigo. Amén.</p><p class="g">Si quieres ir más hondo: <a href="diario.html">el Diario de 90 días</a></p></div><div class="or" id="dinero"><h3>Cuando no alcanza el dinero</h3><p class="v">«Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús» (Filipenses 4:19)</p><p class="o">Señor Jesús, tú ves estas cuentas.
+Dame sabiduría para decidir y paz para dormir.
+Bendice el trabajo de mis manos. Amén.</p><p class="g">Si quieres ir más hondo: <a href="manual.html">el Manual de acompañamiento</a></p></div><div class="or" id="soledad"><h3>Cuando te sientes solo</h3><p class="v">«Y Jehová va delante de ti; él estará contigo, no te dejará, ni te desamparará; no temas ni te intimides» (Deuteronomio 31:8)</p><p class="o">Señor Jesús, la casa está en silencio, pero tú estás aquí.
+Sé mi compañía esta noche.
+Y pon en mi camino a alguien con quien orar. Amén.</p><p class="g">Si quieres ir más hondo: <a href="regalo/atravesar-el-proceso-regalo.pdf">Mi punto de partida (gratis)</a></p></div></section>
+<section class="sec c"><p class="et">Regalo</p><h2>Mi punto de partida</h2><p>Una hoja para ver dónde estás hoy y siete días de oración. Gratis.</p><p style="margin-top:1rem"><a class="btn" href="regalo/atravesar-el-proceso-regalo.pdf">Descargar gratis</a></p><p style="margin-top:1.4rem"><a href="index.html">Ver las guías de Atravesar el proceso</a></p></section>
+<footer>
+  <p class="fuerte">No lo atraviesas solo.</p>
+  <p>Si piensas en hacerte daño, busca ayuda hoy: habla con alguien de confianza o con la línea de crisis de tu país. Pedir ayuda también es una forma de confiar.</p>
+  <p>Este material acompaña y no sustituye la atención médica ni psicológica.</p>
+  <p>Textos bíblicos: Reina-Valera 1960™ © Sociedades Bíblicas en América Latina, 1960. Renovado © Sociedades Bíblicas Unidas, 1988.</p>
+  <p>#atravesarelproceso</p>
+</footer>
+</body>
+</html>
